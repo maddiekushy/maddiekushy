@@ -1,4 +1,4 @@
-'''
+```
 ooooo   ooooo           oooo  oooo            .o. 
 `888'   `888'           `888  `888            888 
  888     888   .ooooo.   888   888   .ooooo.  888 
@@ -6,7 +6,7 @@ ooooo   ooooo           oooo  oooo            .o.
  888     888  888ooo888  888   888  888   888 `8' 
  888     888  888    .o  888   888  888   888 .o. 
 o888o   o888o `Y8bod8P' o888o o888o `Y8bod8P' Y8P 
- '''                                                 
+```                                                
                                                   
                                                   
 ## Hi there! 👋 I'm Maddie Kusner
