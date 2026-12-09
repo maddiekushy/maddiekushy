@@ -1,3 +1,12 @@
+#     #                                
+#     # ###### #      #       ####     
+#     # #      #      #      #    #    
+####### #####  #      #      #    #    
+#     # #      #      #      #    #    
+#     # #      #      #      #    #    
+#     # ###### ###### ######  ####     
+
+
 ## Hi there! 👋 I'm Maddie Kusner
 
 I am an engineering student at Littleton High School and EPIC Campus.
